@@ -55,7 +55,7 @@ Draw a quad only if the quad's average color is less than this value
 `[possible values: default, min, max]` <br>
 The quality of the output image, currently supported only for .png and .jpeg formats.
 
-##### Notes
+### Notes
 * `COLOR` is any valid css color, in rgb or rgba format. See [csscolorparser](https://crates.io/crates/csscolorparser)
 
 
