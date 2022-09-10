@@ -37,7 +37,7 @@ Implies _--no-drawover_
 
 * `--fill-with <IMAGE>` <br>
 The image used to fill the quads. <br>
-Implies _--no-drawover_ and _--fill_
+Implies _--no-drawover_
 
 * `-b, --background <COLOR>` <br>
 When a new image is drawn this will be the backround color. <br>
